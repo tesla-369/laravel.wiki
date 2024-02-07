@@ -1,5 +1,5 @@
 
-#### create new Laravel projects by globally installing [the Laravel installer](https://github.com/laravel/installer) via Composer:
+### create new Laravel projects by globally installing [the Laravel installer](https://github.com/laravel/installer) via Composer:
 `composer global require laravel/installer:^5.4`
 `laravel new shopping-app`
 if u get problem"**laravel command not found"**
